@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: payment-service
+  config:
+    import: "configserver:http://localhost:8888"
+  kafka:
+    listener:
+      acknowledge-mode: record
+      retry:
+        enabled: false
+
+
+#simulate:
+#  paymentFailure: true

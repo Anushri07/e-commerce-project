@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: shipment-service
+  config:
+    import: "configserver:http://localhost:8888"
+
+
+#simulate:
+#  paymentFailure: true
